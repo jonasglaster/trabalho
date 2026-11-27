@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Os Miseráveis - Victor Hugo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="logo">Os Miseráveis</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#livro">O Livro</a></li>
+                <li><a href="#personagens">Personagens</a></li>
+                <li><a href="#citacoes">Citações</a></li>
+                <li><a href="#video">Vídeo</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="capa-livro">
+                <img 
+                    src="src/cover.jpg"
+                    onerror="this.style.display='none';this.parentElement.classList.add('sem-img')"
+                    alt="Capa de Os Miseráveis" 
+                    class="capa-img">
+                <div class="capa-fallback">
+                    <span class="fb-title">Os<br>Miseráveis</span>
+                    <span class="fb-author">Victor Hugo</span>
+                </div>
+            </div>
+            <div class="hero-text">
+                <p class="hero-subtitle">Victor Hugo · 1862</p>
+                <h1 class="hero-title">Os Miseráveis</h1>
+                <p class="hero-quote">"Enquanto houver no mundo ignorância e miséria, livros como este não serão inúteis."</p>
+                <a href="#livro" class="btn">Explorar</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sobre -->
+    <section id="livro" class="section">
+        <div class="container">
+            <h2 class="section-title">O Livro</h2>
+            <p class="lead">Publicado em 1862, <em>Os Miseráveis</em> é uma das maiores obras da literatura mundial. Victor Hugo retrata a França do século XIX através de personagens marcantes como Jean Valjean, Fantine, Cosette e o inspetor Javert.</p>
+            <p>A obra denuncia a miséria e a injustiça social, ao mesmo tempo em que celebra a redenção, o amor e a esperança.</p>
+
+            <div class="stats">
+                <div class="stat"><span class="stat-num">1862</span><span class="stat-label">Publicação</span></div>
+                <div class="stat"><span class="stat-num">5</span><span class="stat-label">Volumes</span></div>
+                <div class="stat"><span class="stat-num">3</span><span class="stat-label">Temas centrais</span></div>
+            </div>
+
+            <div class="temas-mini">
+                <div class="tema-mini">
+                    <h3>Redenção</h3>
+                    <p>A transformação de Jean Valjean através do amor e da bondade.</p>
+                </div>
+                <div class="tema-mini">
+                    <h3>Justiça</h3>
+                    <p>O conflito entre a lei (Javert) e a misericórdia (Valjean).</p>
+                </div>
+                <div class="tema-mini">
+                    <h3>Esperança</h3>
+                    <p>Mesmo na escuridão, a luz da esperança nunca se apaga.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personagens -->
+    <section id="personagens" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Personagens</h2>
+            
+            <div class="personagens-grid">
+                <!-- Originais -->
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/jv.jpg" alt="Jean Valjean">
+                        <span class="inicial">JV</span>
+                    </div>
+                    <h3>Jean Valjean</h3>
+                    <p>O redimido</p>
+                </div>
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/ja.jpg" alt="Javert">
+                        <span class="inicial">J</span>
+                    </div>
+                    <h3>Javert</h3>
+                    <p>O justiceiro</p>
+                </div>
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/co.jpg" alt="Cosette">
+                        <span class="inicial">C</span>
+                    </div>
+                    <h3>Cosette</h3>
+                    <p>A esperança</p>
+                </div>
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/fa.jpg" alt="Fantine">
+                        <span class="inicial">F</span>
+                    </div>
+                    <h3>Fantine</h3>
+                    <p>A mãe</p>
+                </div>
+
+                <!-- Novos -->
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/ep.jpg" alt="Éponine">
+                        <span class="inicial">É</span>
+                    </div>
+                    <h3>Éponine</h3>
+                    <p>A apaixonada</p>
+                </div>
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/th.jpg" alt="Thénardier">
+                        <span class="inicial">T</span>
+                    </div>
+                    <h3>Thénardier</h3>
+                    <p>O vilão</p>
+                </div>
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/mt.jpg" alt="Madame Thénardier">
+                        <span class="inicial">MT</span>
+                    </div>
+                    <h3>Madame Thénardier</h3>
+                    <p>A cruel</p>
+                </div>
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/ga.jpg" alt="Gavroche">
+                        <span class="inicial">G</span>
+                    </div>
+                    <h3>Gavroche</h3>
+                    <p>O moleque</p>
+                </div>
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/en.jpg" alt="Enjolras">
+                        <span class="inicial">E</span>
+                    </div>
+                    <h3>Enjolras</h3>
+                    <p>O líder</p>
+                </div>
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/az.jpg" alt="Azelma">
+                        <span class="inicial">A</span>
+                    </div>
+                    <h3>Azelma</h3>
+                    <p>A irmã</p>
+                </div>
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/gil.jpg" alt="Gillenormand">
+                        <span class="inicial">G</span>
+                    </div>
+                    <h3>Gillenormand</h3>
+                    <p>O avô</p>
+                </div>
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/gra.png" alt="Grantaire">
+                        <span class="inicial">GR</span>
+                    </div>
+                    <h3>Grantaire</h3>
+                    <p>O cético</p>
+                </div>
+                <div class="personagem-card">
+                    <div class="personagem-img">
+                        <img src="src/cm.webp" alt="Combeferre">
+                        <span class="inicial">CM</span>
+                    </div>
+                    <h3>Combeferre</h3>
+                    <p>O filósofo</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Citações -->
+    <section id="citacoes" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Citações</h2>
+            <div class="citacao-box">
+                <blockquote id="citacaoTexto">"Enquanto houver no mundo ignorância e miséria, livros como este não serão inúteis."</blockquote>
+                <cite>— Victor Hugo</cite>
+            </div>
+            <button class="btn btn-small" id="novaCitacao">Nova citação</button>
+        </div>
+    </section>
+
+    <!-- Vídeo -->
+    <section id="video" class="section">
+        <div class="container">
+            <h2 class="section-title">Assista</h2>
+            <div class="video-wrapper">
+                <video controls poster="src/cover.jpg">
+                    <source src="src/1127.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeo HTML5.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p class="footer-title">Os Miseráveis</p>
+        <p class="footer-text">Homenagem à obra de Victor Hugo</p>
+        <p class="footer-copy">© 2026 · 1101 Meritum</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>
